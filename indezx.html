@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Jesica Lusa – Psicopedagoga e Neuropsicopedagoga especialista em aprendizagem infantil. Ajudando seu filho a aprender com confiança." />
+  <title>Jesica Lusa | Psicopedagoga &amp; Neuropsicopedagoga</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + Nunito (corpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Ícones: Feather Icons (CDN) -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HEADER / NAV
+  ============================================================ -->
+  <header id="header" class="header">
+    <div class="container header__inner">
+      <!-- Logo / Nome -->
+      <a href="#home" class="logo">
+        <span class="logo__name">Jesica Lusa</span>
+        <span class="logo__title">Psicopedagoga &amp; Neuropsicopedagoga</span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#beneficios" class="nav__link">Benefícios</a></li>
+          <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li><a href="#contato" class="nav__link nav__link--cta">Agendar Avaliação</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão hambúrguer (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu Mobile Overlay -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul class="mobile-menu__list">
+      <li><a href="#sobre" class="mobile-menu__link">Sobre</a></li>
+      <li><a href="#servicos" class="mobile-menu__link">Serviços</a></li>
+      <li><a href="#beneficios" class="mobile-menu__link">Benefícios</a></li>
+      <li><a href="#depoimentos" class="mobile-menu__link">Depoimentos</a></li>
+      <li><a href="#contato" class="mobile-menu__link mobile-menu__link--cta">Agendar Avaliação</a></li>
+    </ul>
+  </div>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="home" class="hero">
+    <!-- Formas orgânicas decorativas -->
+    <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+    <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+      <div class="hero__text reveal">
+        <span class="hero__badge">Especialista em Aprendizagem Infantil</span>
+        <h1 class="hero__title">
+          Ajudando seu filho a<br />
+          <em>aprender com confiança</em>
+        </h1>
+        <p class="hero__desc">
+          Cada criança tem um jeito único de aprender. Com avaliação especializada
+          e acompanhamento acolhedor, identificamos o caminho para o desenvolvimento
+          pleno do seu filho.
+        </p>
+        <div class="hero__actions">
+          <a href="#contato" class="btn btn--primary">Agendar Avaliação</a>
+          <a href="#sobre" class="btn btn--ghost">Conhecer mais</a>
+        </div>
+      </div>
+
+      <!-- Ilustração / placeholder foto -->
+      <div class="hero__image reveal reveal--delay-1">
+        <div class="hero__photo-frame">
+          <!-- Ícone SVG ilustrativo (substituível por foto real) -->
+          <svg viewBox="0 0 320 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero__illustration"
+            aria-hidden="true">
+            <!-- Fundo suave -->
+            <ellipse cx="160" cy="310" rx="110" ry="40" fill="var(--clr-accent-light)" opacity=".45" />
+            <!-- Corpo / silhueta profissional -->
+            <circle cx="160" cy="115" r="70" fill="var(--clr-cream)" />
+            <ellipse cx="160" cy="115" rx="70" ry="70" fill="var(--clr-accent-light)" opacity=".35" />
+            <!-- Cabeça -->
+            <circle cx="160" cy="100" r="48" fill="var(--clr-sand)" />
+            <!-- Cabelo -->
+            <path
+              d="M112 88 Q130 52 160 58 Q190 52 208 88 Q215 108 210 120 Q190 60 160 65 Q130 60 110 120 Q105 108 112 88Z"
+              fill="#b08b6e" />
+            <!-- Rosto simplificado -->
+            <circle cx="148" cy="102" r="4.5" fill="#fff" opacity=".6" />
+            <circle cx="172" cy="102" r="4.5" fill="#fff" opacity=".6" />
+            <circle cx="149" cy="103" r="2.5" fill="#6d4c41" />
+            <circle cx="173" cy="103" r="2.5" fill="#6d4c41" />
+            <path d="M152 116 Q160 122 168 116" stroke="#6d4c41" stroke-width="1.8" stroke-linecap="round"
+              fill="none" />
+            <!-- Corpo (jaleco / roupa) -->
+            <path d="M105 175 Q108 148 130 140 L160 148 L190 140 Q212 148 215 175 L220 260 L100 260 Z"
+              fill="var(--clr-primary-light)" />
+            <!-- Detalhe jaleco branco -->
+            <path d="M148 148 L160 155 L172 148 L176 260 L144 260 Z" fill="white" opacity=".55" />
+            <!-- Braços -->
+            <path d="M105 175 Q90 200 95 230" stroke="var(--clr-primary-light)" stroke-width="22" stroke-linecap="round"
+              fill="none" />
+            <path d="M215 175 Q230 200 225 230" stroke="var(--clr-primary-light)" stroke-width="22"
+              stroke-linecap="round" fill="none" />
+            <!-- Mão esquerda com livro -->
+            <rect x="68" y="216" width="38" height="26" rx="4" fill="var(--clr-accent)" opacity=".8" />
+            <line x1="87" y1="217" x2="87" y2="241" stroke="white" stroke-width="1.2" opacity=".7" />
+            <!-- Pernas -->
+            <rect x="130" y="255" width="26" height="60" rx="12" fill="var(--clr-primary-deep)" />
+            <rect x="164" y="255" width="26" height="60" rx="12" fill="var(--clr-primary-deep)" />
+            <!-- Sapatos -->
+            <ellipse cx="143" cy="318" rx="18" ry="8" fill="#4a4560" />
+            <ellipse cx="177" cy="318" rx="18" ry="8" fill="#4a4560" />
+            <!-- Estrelinhas decorativas -->
+            <text x="240" y="80" font-size="18" fill="var(--clr-accent)" opacity=".7">✦</text>
+            <text x="60" y="150" font-size="12" fill="var(--clr-accent)" opacity=".5">✦</text>
+            <text x="255" y="200" font-size="10" fill="var(--clr-primary)" opacity=".4">✦</text>
+          </svg>
+        </div>
+        <!-- Cartão flutuante de credencial -->
+        <div class="hero__badge-card">
+          <i data-feather="award" class="hero__badge-icon"></i>
+          <div>
+            <strong>CRP Registrada</strong>
+            <small>Conselho Regional de Psicologia</small>
+          </div>
+        </div>
+        <!-- Cartão flutuante de experiência -->
+        <div class="hero__exp-card">
+          <span class="hero__exp-number">+8</span>
+          <span class="hero__exp-text">anos de<br />experiência</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Estatísticas rápidas -->
+    <div class="container">
+      <div class="hero__stats reveal reveal--delay-2">
+        <div class="stat">
+          <span class="stat__number" data-target="350">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Crianças atendidas</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__number" data-target="98">0</span><span class="stat__plus">%</span>
+          <span class="stat__label">Famílias satisfeitas</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__number" data-target="8">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Anos de experiência</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__number" data-target="15">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Especializações</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SOBRE
+  ============================================================ -->
+  <section id="sobre" class="sobre section">
+    <div class="container sobre__grid">
+      <!-- Coluna de imagem / visual -->
+      <div class="sobre__visual reveal">
+        <div class="sobre__img-wrap">
+          <!-- Placeholder com inicial estilizada -->
+          <div class="sobre__avatar">
+            <span>JL</span>
+          </div>
+          <div class="sobre__img-deco" aria-hidden="true"></div>
+        </div>
+        <!-- Credenciais em card -->
+        <div class="sobre__cred-list">
+          <div class="cred-item">
+            <i data-feather="book-open"></i>
+            <span>Graduação em Pedagogia</span>
+          </div>
+          <div class="cred-item">
+            <i data-feather="star"></i>
+            <span>Pós-graduação em Psicopedagogia Clínica</span>
+          </div>
+          <div class="cred-item">
+            <i data-feather="zap"></i>
+            <span>Especialização em Neuropsicopedagogia</span>
+          </div>
+          <div class="cred-item">
+            <i data-feather="heart"></i>
+            <span>Formação em Educação Inclusiva</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna de texto -->
+      <div class="sobre__content reveal reveal--delay-1">
+        <span class="section__badge">Sobre mim</span>
+        <h2 class="section__title">Cuidando do aprendizado<br /><em>com ciência e amor</em></h2>
+        <p class="sobre__lead">
+          Olá! Sou a Jesica Lusa, Psicopedagoga e Neuropsicopedagoga com mais de 8 anos
+          dedicados a compreender e transformar a jornada de aprendizagem de crianças.
+        </p>
+        <p>
+          Acredito que toda criança possui um potencial único que merece ser descoberto e
+          desenvolvido com respeito, carinho e método. Meu trabalho une o conhecimento
+          neurocientífico com uma abordagem humanizada, criando um espaço seguro onde
+          cada criança se sente capaz de aprender.
+        </p>
+        <p>
+          Atendo crianças com dificuldades de leitura e escrita, TDAH, dislexia, discalculia,
+          atraso no desenvolvimento, ansiedade escolar e outras condições que impactam o
+          aprendizado. Trabalho em parceria com as famílias e com a escola, pois sei que
+          o sucesso de uma criança depende de toda uma rede de apoio.
+        </p>
+        <a href="#contato" class="btn btn--primary" style="margin-top:1.5rem">Quero conhecer melhor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVIÇOS
+  ============================================================ -->
+  <section id="servicos" class="servicos section section--alt">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__badge">O que ofereço</span>
+        <h2 class="section__title">Serviços especializados<br /><em>para o desenvolvimento do seu filho</em></h2>
+        <p class="section__desc">
+          Cada serviço é pensado para atender as necessidades individuais da criança,
+          sempre com um olhar atento e acolhedor.
+        </p>
+      </div>
+
+      <div class="servicos__grid">
+
+        <article class="service-card reveal">
+          <div class="service-card__icon">
+            <i data-feather="search"></i>
+          </div>
+          <h3 class="service-card__title">Avaliação Psicopedagógica</h3>
+          <p class="service-card__text">
+            Mapeamento completo do perfil de aprendizagem da criança, identificando
+            potencialidades e dificuldades por meio de instrumentos científicos validados.
+          </p>
+          <ul class="service-card__list">
+            <li>Avaliação cognitiva e emocional</li>
+            <li>Análise do processamento da leitura e escrita</li>
+            <li>Relatório detalhado para família e escola</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal reveal--delay-1">
+          <div class="service-card__icon">
+            <i data-feather="activity"></i>
+          </div>
+          <h3 class="service-card__title">Intervenção Psicopedagógica</h3>
+          <p class="service-card__text">
+            Sessões individualizadas com estratégias lúdicas e científicas que estimulam
+            habilidades cognitivas, emocionais e acadêmicas da criança.
+          </p>
+          <ul class="service-card__list">
+            <li>Plano terapêutico personalizado</li>
+            <li>Jogos e atividades sensoriais</li>
+            <li>Desenvolvimento da autoestima escolar</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal reveal--delay-2">
+          <div class="service-card__icon">
+            <i data-feather="brain"></i>
+          </div>
+          <h3 class="service-card__title">Avaliação Neuropsicopedagógica</h3>
+          <p class="service-card__text">
+            Investigação aprofundada das funções neurológicas relacionadas ao aprendizado,
+            integrando neurociência e psicopedagogia para diagnósticos mais precisos.
+          </p>
+          <ul class="service-card__list">
+            <li>Avaliação das funções executivas</li>
+            <li>Análise de atenção e memória</li>
+            <li>Orientação para laudos e encaminhamentos</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon">
+            <i data-feather="users"></i>
+          </div>
+          <h3 class="service-card__title">Orientação de Pais e Família</h3>
+          <p class="service-card__text">
+            Sessões dedicadas a orientar as famílias sobre como apoiar o aprendizado
+            em casa, criando um ambiente estimulante e seguro para a criança.
+          </p>
+          <ul class="service-card__list">
+            <li>Estratégias para rotina de estudos</li>
+            <li>Como lidar com recusas e frustrações</li>
+            <li>Parceria família-escola-psicopedagoga</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal reveal--delay-1">
+          <div class="service-card__icon">
+            <i data-feather="book"></i>
+          </div>
+          <h3 class="service-card__title">Acompanhamento Escolar</h3>
+          <p class="service-card__text">
+            Suporte contínuo ao processo de aprendizagem, com orientação direta
+            à escola e adaptações pedagógicas quando necessário.
+          </p>
+          <ul class="service-card__list">
+            <li>Contato com coordenação e professores</li>
+            <li>Adaptações curriculares</li>
+            <li>Monitoramento de progresso</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal reveal--delay-2">
+          <div class="service-card__icon">
+            <i data-feather="globe"></i>
+          </div>
+          <h3 class="service-card__title">Atendimento Online</h3>
+          <p class="service-card__text">
+            Sessões por videoconferência com a mesma qualidade e acolhimento
+            do atendimento presencial, para famílias de qualquer localidade.
+          </p>
+          <ul class="service-card__list">
+            <li>Plataforma segura e fácil de usar</li>
+            <li>Flexibilidade de horários</li>
+            <li>Material enviado digitalmente</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <div class="servicos__cta reveal">
+        <p>Não sabe por qual serviço começar? <strong>Entre em contato</strong> e vamos conversar.</p>
+        <a href="#contato" class="btn btn--primary">Falar comigo agora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BENEFÍCIOS
+  ============================================================ -->
+  <section id="beneficios" class="beneficios section">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__badge">Por que investir</span>
+        <h2 class="section__title">O que muda na vida do<br /><em>seu filho com o acompanhamento</em></h2>
+      </div>
+
+      <div class="beneficios__layout">
+        <!-- Lista de benefícios -->
+        <div class="beneficios__list">
+          <div class="benefit-item reveal">
+            <div class="benefit-item__icon" style="--icon-clr: var(--clr-accent)">
+              <i data-feather="trending-up"></i>
+            </div>
+            <div>
+              <h4>Melhora no desempenho escolar</h4>
+              <p>Notas mais altas, maior participação nas aulas e desenvolvimento das habilidades de leitura, escrita e
+                cálculo.</p>
+            </div>
+          </div>
+          <div class="benefit-item reveal reveal--delay-1">
+            <div class="benefit-item__icon" style="--icon-clr: var(--clr-primary)">
+              <i data-feather="smile"></i>
+            </div>
+            <div>
+              <h4>Autoestima e confiança elevadas</h4>
+              <p>A criança passa a se ver como capaz, reduzindo a ansiedade escolar e a resistência em ir para a escola.
+              </p>
+            </div>
+          </div>
+          <div class="benefit-item reveal reveal--delay-2">
+            <div class="benefit-item__icon" style="--icon-clr: #e8a87c">
+              <i data-feather="target"></i>
+            </div>
+            <div>
+              <h4>Desenvolvimento da autonomia</h4>
+              <p>Criança aprende a se organizar, planejar e resolver desafios com mais independência e criatividade.</p>
+            </div>
+          </div>
+          <div class="benefit-item reveal">
+            <div class="benefit-item__icon" style="--icon-clr: var(--clr-accent)">
+              <i data-feather="heart"></i>
+            </div>
+            <div>
+              <h4>Família mais tranquila e unida</h4>
+              <p>Com orientação e suporte, os pais se sentem mais seguros e o ambiente familiar fica mais leve e
+                harmonioso.</p>
+            </div>
+          </div>
+          <div class="benefit-item reveal reveal--delay-1">
+            <div class="benefit-item__icon" style="--icon-clr: var(--clr-primary)">
+              <i data-feather="shield"></i>
+            </div>
+            <div>
+              <h4>Diagnóstico precoce e preciso</h4>
+              <p>Identificação rápida de dislexia, TDAH, discalculia e outras condições, evitando anos de sofrimento
+                desnecessário.</p>
+            </div>
+          </div>
+          <div class="benefit-item reveal reveal--delay-2">
+            <div class="benefit-item__icon" style="--icon-clr: #e8a87c">
+              <i data-feather="layers"></i>
+            </div>
+            <div>
+              <h4>Estratégias para a vida toda</h4>
+              <p>As técnicas aprendidas acompanham a criança pelo resto da vida, impactando positivamente todas as áreas
+                do desenvolvimento.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual lateral -->
+        <div class="beneficios__visual reveal reveal--delay-1">
+          <div class="beneficios__card-big">
+            <div class="beneficios__quote">
+              <i data-feather="message-circle"></i>
+            </div>
+            <blockquote>
+              "Quando uma criança descobre que <em>pode aprender</em>, ela não para mais.
+              O nosso papel é acender essa chama."
+            </blockquote>
+            <cite>— Jesica Lusa</cite>
+          </div>
+          <div class="beneficios__tags">
+            <span class="tag">Dislexia</span>
+            <span class="tag">TDAH</span>
+            <span class="tag">Discalculia</span>
+            <span class="tag">Disfasia</span>
+            <span class="tag">Ansiedade Escolar</span>
+            <span class="tag">Atraso no Desenvolvimento</span>
+            <span class="tag">Déficit de Atenção</span>
+            <span class="tag">Dificuldade de Leitura</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DEPOIMENTOS
+  ============================================================ -->
+  <section id="depoimentos" class="depoimentos section section--alt">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__badge">Depoimentos</span>
+        <h2 class="section__title">O que as famílias<br /><em>estão dizendo</em></h2>
+        <p class="section__desc">Histórias reais de transformação e esperança.</p>
+      </div>
+
+      <div class="depo__grid">
+
+        <article class="depo-card reveal">
+          <div class="depo-card__stars" aria-label="5 estrelas">
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+          </div>
+          <p class="depo-card__text">
+            "Meu filho de 8 anos tinha muita dificuldade para ler e estava se recusando ir à escola.
+            Após 4 meses com a Jesica, ele não só melhorou na leitura como voltou a gostar de estudar.
+            Foi uma transformação incrível!"
+          </p>
+          <footer class="depo-card__author">
+            <div class="depo-card__avatar" style="--av-clr: #a8d8c2">M</div>
+            <div>
+              <strong>Mariana Costa</strong>
+              <small>Mãe do Lucas, 8 anos</small>
+            </div>
+          </footer>
+        </article>
+
+        <article class="depo-card reveal reveal--delay-1">
+          <div class="depo-card__stars" aria-label="5 estrelas">
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+          </div>
+          <p class="depo-card__text">
+            "A Jesica identificou a dislexia da minha filha quando já tínhamos desistido de entender
+            o que acontecia. O relatório que ela nos entregou foi fundamental para conseguirmos
+            apoio na escola. Profissional excepcional!"
+          </p>
+          <footer class="depo-card__author">
+            <div class="depo-card__avatar" style="--av-clr: #b5c8e8">R</div>
+            <div>
+              <strong>Roberto Mendes</strong>
+              <small>Pai da Sofia, 10 anos</small>
+            </div>
+          </footer>
+        </article>
+
+        <article class="depo-card reveal reveal--delay-2">
+          <div class="depo-card__stars" aria-label="5 estrelas">
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+          </div>
+          <p class="depo-card__text">
+            "Além de cuidar do nosso filho com TDAH, a Jesica nos orientou muito bem sobre como
+            ajudá-lo em casa. Hoje somos uma família mais unida e ele está muito melhor na escola.
+            Recomendo de olhos fechados!"
+          </p>
+          <footer class="depo-card__author">
+            <div class="depo-card__avatar" style="--av-clr: #e8c8a8">A</div>
+            <div>
+              <strong>Ana Paula Ferreira</strong>
+              <small>Mãe do Pedro, 7 anos</small>
+            </div>
+          </footer>
+        </article>
+
+        <article class="depo-card reveal">
+          <div class="depo-card__stars" aria-label="5 estrelas">
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+          </div>
+          <p class="depo-card__text">
+            "Nossa filha chegou sem conseguir escrever o próprio nome com 6 anos. Hoje, com 8,
+            ela lê livros sozinha! A paciência e o método da Jesica fizeram toda a diferença.
+            Uma profissional que ama o que faz."
+          </p>
+          <footer class="depo-card__author">
+            <div class="depo-card__avatar" style="--av-clr: #d4b8e0">C</div>
+            <div>
+              <strong>Carlos e Beatriz Oliveira</strong>
+              <small>Pais da Isabela, 8 anos</small>
+            </div>
+          </footer>
+        </article>
+
+        <article class="depo-card reveal reveal--delay-1">
+          <div class="depo-card__stars" aria-label="5 estrelas">
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+          </div>
+          <p class="depo-card__text">
+            "O atendimento online foi uma surpresa positiva. Mesmo à distância, a Jesica conseguiu
+            criar um vínculo incrível com meu filho. A comunicação com a família é constante
+            e muito transparente. Super recomendo!"
+          </p>
+          <footer class="depo-card__author">
+            <div class="depo-card__avatar" style="--av-clr: #a8d8c2">F</div>
+            <div>
+              <strong>Fernanda Lima</strong>
+              <small>Mãe do Gabriel, 9 anos</small>
+            </div>
+          </footer>
+        </article>
+
+        <article class="depo-card reveal reveal--delay-2">
+          <div class="depo-card__stars" aria-label="5 estrelas">
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+            <i data-feather="star" class="star--filled"></i>
+          </div>
+          <p class="depo-card__text">
+            "Minha filha tinha muita ansiedade na escola e chorava toda manhã. A Jesica não
+            só ajudou no aprendizado como também trabalhou a parte emocional. Hoje ela vai
+            feliz para a escola. Gratidão enorme!"
+          </p>
+          <footer class="depo-card__author">
+            <div class="depo-card__avatar" style="--av-clr: #b5c8e8">P</div>
+            <div>
+              <strong>Patricia Rodrigues</strong>
+              <small>Mãe da Laura, 6 anos</small>
+            </div>
+          </footer>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTATO
+  ============================================================ -->
+  <section id="contato" class="contato section">
+    <div class="container contato__grid">
+
+      <!-- Informações de contato -->
+      <div class="contato__info reveal">
+        <span class="section__badge">Vamos conversar</span>
+        <h2 class="section__title">Agende uma<br /><em>avaliação gratuita</em></h2>
+        <p class="contato__desc">
+          Dê o primeiro passo para transformar a relação do seu filho com o aprendizado.
+          Entre em contato e vamos conversar sobre como posso ajudar.
+        </p>
+
+        <div class="contato__channels">
+          <a href="https://wa.me/5554999999999" class="channel-item channel-item--whatsapp" target="_blank"
+            rel="noopener">
+            <!-- WhatsApp SVG icon -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            <div>
+              <strong>WhatsApp</strong>
+              <small>(54) 9 9999-9999</small>
+            </div>
+          </a>
+          <div class="channel-item">
+            <i data-feather="mail"></i>
+            <div>
+              <strong>E-mail</strong>
+              <small>contato@jesicalusa.com.br</small>
+            </div>
+          </div>
+          <div class="channel-item">
+            <i data-feather="map-pin"></i>
+            <div>
+              <strong>Localização</strong>
+              <small>Passo Fundo – RS (e Online)</small>
+            </div>
+          </div>
+          <div class="channel-item">
+            <i data-feather="clock"></i>
+            <div>
+              <strong>Horário de atendimento</strong>
+              <small>Segunda a Sexta: 8h às 18h</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário -->
+      <div class="contato__form-wrap reveal reveal--delay-1">
+        <form id="contactForm" class="contact-form" novalidate>
+          <h3 class="contact-form__title">Envie uma mensagem</h3>
+
+          <div class="form-group">
+            <label for="nome">Seu nome <span aria-hidden="true">*</span></label>
+            <input type="text" id="nome" name="nome" placeholder="Ex: Maria Silva" required autocomplete="name" />
+            <span class="form-error" id="nomeError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required autocomplete="email" />
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="telefone">WhatsApp / Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(54) 9 9999-9999" autocomplete="tel" />
+          </div>
+
+          <div class="form-group">
+            <label for="crianca">Idade da criança <span aria-hidden="true">*</span></label>
+            <select id="crianca" name="crianca" required>
+              <option value="" disabled selected>Selecione a faixa etária</option>
+              <option value="3-5">3 a 5 anos</option>
+              <option value="6-8">6 a 8 anos</option>
+              <option value="9-11">9 a 11 anos</option>
+              <option value="12+">12 anos ou mais</option>
+            </select>
+            <span class="form-error" id="criancaError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Conte um pouco sobre a situação <span aria-hidden="true">*</span></label>
+            <textarea id="mensagem" name="mensagem" rows="4"
+              placeholder="Descreva brevemente as dificuldades ou dúvidas que seu filho está enfrentando..."
+              required></textarea>
+            <span class="form-error" id="mensagemError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">
+            <i data-feather="send"></i>
+            Enviar mensagem
+          </button>
+
+          <!-- Mensagem de sucesso -->
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+            <i data-feather="check-circle"></i>
+            <p><strong>Mensagem enviada com sucesso!</strong><br />
+              Entrarei em contato em breve. Muito obrigada! 💙</p>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__name">Jesica Lusa</span>
+        <span class="logo__title">Psicopedagoga &amp; Neuropsicopedagoga</span>
+        <p class="footer__tagline">
+          Transformando dificuldades em possibilidades,<br />
+          uma criança de cada vez. 💙
+        </p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Avaliação Psicopedagógica</a></li>
+          <li><a href="#servicos">Intervenção Psicopedagógica</a></li>
+          <li><a href="#servicos">Avaliação Neuropsicopedagógica</a></li>
+          <li><a href="#servicos">Orientação de Pais</a></li>
+          <li><a href="#servicos">Atendimento Online</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__contact">
+        <h4>Contato</h4>
+        <ul>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"
+              style="flex-shrink:0">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            (54) 9 9999-9999
+          </li>
+          <li><i data-feather="mail" style="width:16px;height:16px;flex-shrink:0"></i> contato@jesicalusa.com.br</li>
+          <li><i data-feather="map-pin" style="width:16px;height:16px;flex-shrink:0"></i> Passo Fundo – RS</li>
+          <li><i data-feather="monitor" style="width:16px;height:16px;flex-shrink:0"></i> Atendimento Online</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> Jesica Lusa – Psicopedagoga. Todos os direitos reservados.</p>
+        <p>Desenvolvido com 💙 para famílias que acreditam no potencial dos seus filhos.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BOTÃO WHATSAPP FLUTUANTE
+  ============================================================ -->
+  <a href="https://wa.me/5554999999999?text=Olá%20Jesica!%20Gostaria%20de%20agendar%20uma%20avaliação%20para%20meu%20filho."
+    class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+    <span class="whatsapp-float__tooltip">Fale comigo!</span>
+  </a>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo" hidden>
+    <i data-feather="arrow-up"></i>
+  </button>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
